@@ -1,4 +1,4 @@
-uv run benchmark_without_hf_pipeline.py \
+uv run whisper_infer_without_pipeline.py \
   --audio_dir audio \
   --onnx_dir whisper-base-with-past \
   --model_id openai/whisper-base \
